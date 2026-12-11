@@ -1,3 +1,4 @@
 LibreOffice
 Linux
 Firefox
+GIMP
